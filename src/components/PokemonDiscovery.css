@@ -1,0 +1,20 @@
+ .pokemon-discovery {
+  text-align: center;
+}
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.loading-message, .error-message, .end-message {
+  padding: 20px;
+  font-size: 1.2em;
+  color: #666;
+  border-radius: 8px;
+  background-color: #fff;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
